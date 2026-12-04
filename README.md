@@ -1,9 +1,15 @@
-[![Annadan Community Banner](docs/assets/annadan-community-banner.jpg)](https://annadan-00.vercel.app/)
+<p align="center">
+  <a href="https://annadan-00.vercel.app/">
+    <img src="Annadan-00/docs/assets/annadan-community-banner.jpg"
+         alt="Annadan Community Banner"
+         width="100%">
+  </a>
+</p>
 
 <p align="center">
-
-![Annadan Logo](images/annadan-watermark.jpeg)
-
+  <img src="Annadan-00/images/annadan-watermark.jpeg"
+       alt="Annadan Logo"
+       width="180">
 </p>
 
 # Annadan — Community Food Rescue Platform
