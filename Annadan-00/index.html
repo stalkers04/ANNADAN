@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annadan | Food rescue dashboard</title><link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div class="container">
+  <aside class="sidebar">
+    <div class="logo"><i class="fa-solid fa-hand-holding-heart"></i><h2>Annadan</h2><p>Connect • Donate • Nourish</p></div>
+    <nav></nav>
+    <div class="sidebar-message"><i class="fa-solid fa-seedling"></i><h3>Together</h3><p>We can reduce food waste and fight hunger.</p></div>
+    <div class="account"><p>You are logged in as</p><h4>Member</h4><a href="profile.html">View Profile</a></div>
+    <a href="#logout" class="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+  </aside>
+  <main class="main-content">
+    <header class="topbar">
+      <div class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="dashboard-search" type="search" placeholder="Search available food, location…" aria-label="Search food donations"></div>
+      <div class="profile"><i class="fa-regular fa-bell"></i><div class="profile-info"><div class="avatar">A</div><span>Member</span><i class="fa-solid fa-chevron-down"></i></div></div>
+    </header>
+    <section class="hero">
+      <img class="hero-watermark" src="images/annadan-watermark.jpeg" alt="" aria-hidden="true">
+      <div class="sponsor-ticker" aria-label="Community partner categories">
+        <div class="sponsor-track" id="sponsor-track"><span>COMMUNITY PARTNERS</span><b>Be our first community partner</b><b>Join the Annadan network</b></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">COMMUNITY FOOD RESCUE NETWORK</p><h1>ANNADAN</h1>
+        <h2>Your Extra Can Be<br>Someone's Enough <span>♡</span></h2>
+        <p>Connect donors, receivers and volunteers to redistribute surplus food and reduce waste.</p>
+        <div class="hero-buttons">
+          <a class="primary-btn" href="create-donation.html" data-roles="donor"><i class="fa-solid fa-heart"></i> Donate Food →</a>
+          <a class="secondary-btn" href="donations.html">Find Food →</a>
+          <a class="secondary-btn" href="requests.html" data-roles="donor">Review incoming claims →</a>
+        </div>
+      </div>
+    </section>
+    <section class="features">
+      <div class="feature-card"><i class="fa-solid fa-leaf"></i><div><h3>Reduce Food Waste</h3><p>Give surplus food a new purpose</p></div></div>
+      <div class="feature-card"><i class="fa-solid fa-users"></i><div><h3>Feed the Needy</h3><p>Support people in need</p></div></div>
+      <div class="feature-card"><i class="fa-solid fa-handshake"></i><div><h3>Build Community</h3><p>Coordinate local food rescue</p></div></div>
+      <div class="feature-card"><i class="fa-solid fa-earth-asia"></i><div><h3>Go Green</h3><p>Work towards a sustainable future</p></div></div>
+    </section>
+    <section class="dashboard-grid">
+      <div class="donations-section">
+        <div class="section-heading"><h2><i class="fa-solid fa-gift"></i> Available Food Donations</h2><a href="donations.html">View All →</a></div>
+        <div id="dashboard-listings" class="dashboard-listings"><p class="empty-message">Loading available food…</p></div>
+      </div>
+      <div class="right-section">
+        <div class="impact-section"><h2><i class="fa-solid fa-chart-simple"></i> Your Annadan space</h2>
+          <div class="impact-stats"><div><i class="fa-solid fa-utensils"></i><h2 id="my-donations-count">—</h2><p>My donations</p></div><div><i class="fa-solid fa-hand-holding-heart"></i><h2 id="my-claims-count">—</h2><p>My food claims</p></div><div><i class="fa-solid fa-users"></i><h2 id="community-count">—</h2><p>Partner applications</p></div></div>
+          <div class="thank-you"><i class="fa-solid fa-seedling"></i><div><h3>Every meal counts</h3><p>Help good food reach the people who need it.</p></div></div>
+        </div>
+        <div class="nearby-section"><h2><i class="fa-solid fa-wand-magic-sparkles"></i> Annadan Assistant</h2><div class="assistant-promo"><p>Ask about food safety, donation steps or how Annadan works.</p><a href="gemini-assistant.html" class="feature-action">Open Gemini Assistant →</a></div></div>
+      </div>
+    </section>
+    <section class="bottom-banner"><div><h2>Together for a Zero Food Waste Tomorrow</h2><p>Donate. Volunteer. Make an Impact.</p></div><a class="join-button" href="community-partners.html">Become a Community Partner →</a></section>
+  </main>
+</div>
+<script type="module" src="js/app-shell.js"></script>
+<script type="module" src="js/dashboard.js"></script>
+</body></html>

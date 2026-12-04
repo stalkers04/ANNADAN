@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Publish Food Donation | Annadan</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></head>
+<body data-requires-role="donor"><div class="container"><aside class="sidebar"><div class="logo"><i class="fa-solid fa-hand-holding-heart"></i><h2>Annadan</h2><p>Connect • Donate • Nourish</p></div><nav></nav><div class="sidebar-message"><i class="fa-solid fa-seedling"></i><h3>Together</h3><p>We can reduce food waste and fight hunger.</p></div><div class="account"><p>You are logged in as</p><h4>Food Donor</h4><a href="profile.html">View Profile</a></div><a href="#logout" class="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></aside>
+<main class="main-content content-page"><header class="page-heading"><div><p class="profile-eyebrow">DONOR WORKSPACE</p><h1>Publish a food donation</h1><p>Share safe, surplus food with a nearby receiver.</p></div><a href="index.html" class="profile-home-link">Back to Home</a></header>
+<form id="donation-form" class="form-panel">
+<label class="feature-field">Food title<input name="title" minlength="3" maxlength="120" placeholder="e.g. 40 packed vegetarian meals" required></label>
+<label class="feature-field">Description<textarea name="description" rows="3" maxlength="3000" placeholder="Ingredients, preparation time and storage details"></textarea></label>
+<div class="form-grid"><label class="feature-field">Food category<select name="food_category"><option value="prepared_meal">Prepared meal</option><option value="packaged_food">Packaged food</option><option value="bakery">Bakery</option><option value="groceries">Groceries</option><option value="other">Other</option></select></label>
+<label class="feature-field">Quantity<input name="quantity" type="number" min="1" step="1" required></label>
+<label class="feature-field">Unit<select name="quantity_unit"><option value="meals">Meals</option><option value="boxes">Boxes</option><option value="packets">Packets</option><option value="kg">Kg</option><option value="litres">Litres</option><option value="items">Items</option></select></label>
+<label class="feature-field">Source / organisation<input name="source_name" maxlength="120" placeholder="Restaurant, office, home"></label></div>
+<label class="feature-field">Pickup address<textarea name="pickup_address" rows="2" minlength="3" maxlength="500" required></textarea></label>
+<label class="feature-field">Pickup instructions<textarea name="pickup_instructions" rows="2" maxlength="1000"></textarea></label>
+<label class="feature-field">Pickup deadline<input name="pickup_deadline" type="datetime-local" required></label>
+<button class="feature-action" type="submit">Publish donation</button><p id="donation-status" class="feature-status" aria-live="polite"></p></form></main></div>
+<script type="module" src="js/app-shell.js"></script><script type="module" src="js/create-donation.js"></script></body></html>

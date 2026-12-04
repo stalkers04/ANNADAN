@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Activity | Annadan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div class="container">
+    <aside class="sidebar">
+        <div class="logo"><i class="fa-solid fa-hand-holding-heart"></i><h2>Annadan</h2><p>Connect • Donate • Nourish</p></div>
+        <nav>
+            <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="donations.html"><i class="fa-solid fa-gift"></i> Donations</a>
+            <a href="requests.html"><i class="fa-regular fa-heart"></i> Requests</a>
+            <a href="activity.html" class="active"><i class="fa-solid fa-clock-rotate-left"></i> My Activity</a>
+            <a href="impact.html"><i class="fa-solid fa-chart-simple"></i> Impact</a>
+            <a href="features.html"><i class="fa-solid fa-wand-magic-sparkles"></i> More tools</a>
+            <a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+            <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+        </nav>
+        <div class="sidebar-message"><i class="fa-solid fa-seedling"></i><h3>Together</h3><p>We can reduce food waste and fight hunger ❤️</p></div>
+        <div class="account"><p>You are logged in as</p><h4>Volunteer 🟢</h4><a href="profile.html">View Profile</a></div>
+    </aside>
+
+    <main class="main-content content-page">
+        <header class="page-heading">
+            <div><p class="profile-eyebrow">YOUR ANNADAN JOURNEY</p><h1>My Activity</h1><p>Keep track of the food you share and request.</p></div>
+            <a href="index.html" class="profile-home-link">Back to Home</a>
+        </header>
+
+        <section class="activity-summary">
+            <div><span>Donations shared</span><strong id="activity-donations">—</strong></div>
+            <div><span>Food requests</span><strong id="activity-requests">—</strong></div>
+            <div><span>Meals / units listed</span><strong id="activity-meals">—</strong></div>
+        </section>
+
+        <section class="activity-panel">
+            <div class="activity-empty-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+            <h2 id="activity-empty-title">Loading your activity…</h2>
+            <p id="activity-empty-text">Your saved donations and food requests will appear here.</p>
+            <a href="donations.html">Browse available food →</a>
+        </section>
+        <section id="activity-feed" class="activity-feed" aria-live="polite"></section>
+    </main>
+</div>
+<script type="module" src="js/app-shell.js"></script>
+<script type="module" src="js/activity.js"></script>
+</body>
+</html>
+
+

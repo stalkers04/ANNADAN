@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#176b45"><title>Confirming your email | Annadan</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="register-page">
+  <main class="register-card auth-callback-card">
+    <a class="register-logo" href="index.html"><i class="fa-solid fa-hand-holding-heart"></i><span>Annadan</span></a>
+    <h1>Email confirmation</h1>
+    <p id="confirmation-status" class="register-intro" role="status" aria-live="polite">Verifying your confirmation link securely…</p>
+    <div class="auth-callback-actions" id="confirmation-actions" hidden>
+      <a class="feature-action" href="login.html">Go to sign in</a>
+      <a class="auth-inline-link" href="register.html">Back to registration</a>
+    </div>
+    <form id="resend-confirmation-form" class="auth-resend-form" hidden>
+      <label for="confirmation-email">Email address</label>
+      <input id="confirmation-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+      <button class="auth-resend" type="submit">Send a new confirmation email</button>
+      <p id="resend-confirmation-status" class="register-message" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+  <script type="module" src="js/auth-callback.js"></script>
+</body>
+</html>

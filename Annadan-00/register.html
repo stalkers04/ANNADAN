@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join Annadan</title><link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="register-page">
+  <main class="register-card">
+    <a class="register-logo" href="index.html"><i class="fa-solid fa-hand-holding-heart"></i><span>Annadan</span></a>
+    <h1>Create your account</h1><p class="register-intro">Join your community and help good food reach people who need it.</p>
+    <form id="register-form">
+      <label for="full-name">Full name</label><input id="full-name" name="fullName" type="text" autocomplete="name" required minlength="2">
+      <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required>
+      <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required minlength="7">
+      <label for="role">I want to join as</label>
+      <select id="role" name="role" required>
+        <option value="">Choose a role</option><option value="donor">Food donor</option>
+        <option value="ngo">Receiver / NGO / Shelter</option><option value="volunteer">Volunteer</option>
+      </select>
+      <label for="password">Password</label><input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+      <label for="confirm-password">Confirm password</label><input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" required>
+      <button type="submit">Create account</button>
+    </form>
+    <p id="register-message" class="register-message" role="status" aria-live="polite"></p>
+    <button id="resend-confirmation" class="auth-resend" type="button" hidden>Resend confirmation email</button>
+    <p class="auth-switch">Already registered? <a href="login.html">Sign in</a></p>
+  </main>
+  <script type="module" src="js/auth.js"></script>
+</body></html>
