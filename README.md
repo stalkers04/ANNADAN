@@ -1,69 +1,89 @@
 <p align="center">
   <a href="https://annadan-00.vercel.app/">
-    <img src="Annadan-00/docs/assets/annadan-community-banner.jpg"
-         alt="Annadan Community Banner"
-         width="100%">
+    <img src="./Annadan-00/docs/assets/annadan-community-banner.jpg" alt="Annadan Community Banner" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <img src="Annadan-00/images/annadan-watermark.jpeg"
-       alt="Annadan Logo"
-       width="180">
+  <img src="./Annadan-00/images/annadan-watermark.jpeg" alt="Annadan Logo" width="180">
 </p>
 
-# Annadan — Community Food Rescue Platform
-
-### Connect • Donate • Nourish
+<h1 align="center">Annadan — Community Food Rescue Platform</h1>
 
 <p align="center">
-
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Visit_Annadan-246b45?style=for-the-badge&logo=vercel&logoColor=white)](https://annadan-00.vercel.app/)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
+  <strong>Connect • Donate • Nourish</strong>
 </p>
 
-**Annadan** is a community-focused food rescue platform designed to connect food donors, receivers, NGOs, and volunteers to redistribute surplus food and reduce avoidable food waste.
+<p align="center">
+  <a href="https://annadan-00.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Annadan-246b45?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo">
+  </a>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+</p>
 
-**Live Website:** https://annadan-00.vercel.app/
+<p align="center">
+  A community-driven platform connecting food donors, receivers, NGOs, and volunteers to redistribute surplus food and reduce food waste.
+</p>
 
 ---
 
-## 🌐 About the Project
+## 🌐 Live Application
 
-Annadan is built around one simple idea: good food should reach people who need it.
+<p align="center">
+  <a href="https://annadan-00.vercel.app/">
+    <strong>🚀 Visit Annadan — Live Website</strong>
+  </a>
+</p>
 
-The platform provides a digital space where donors can publish surplus food listings, receivers and NGOs can discover available donations, and volunteers can support community coordination.
+**Live URL:** https://annadan-00.vercel.app/
 
-Our mission is to encourage food sharing, reduce food wastage, and make community food redistribution easier through technology.
+## 📖 About Annadan
+
+Annadan is a community-focused food rescue platform built around one simple mission:
+
+**Good food should reach people who need it.**
+
+The platform connects food donors, receivers, NGOs, and volunteers through a digital environment where surplus food can be published, discovered, and requested.
+
+Our goal is to encourage food sharing, reduce avoidable food waste, and support communities through technology.
+
+## 🎯 Our Mission
+
+- Reduce avoidable food waste.
+- Connect food donors with people in need.
+- Support NGOs and community organizations.
+- Encourage volunteers to participate in food redistribution.
+- Use technology to create meaningful social impact.
 
 ## ✨ Key Features
 
 | Feature | Description |
 |---|---|
-| 🔐 Authentication | User registration, login, and email confirmation using Supabase Auth. |
+| 🔐 Authentication | Registration, login, and email confirmation using Supabase Auth. |
 | 👥 Role-Based Access | Different experiences for donors, receivers, NGOs, volunteers, and administrators. |
 | 🍲 Food Donations | Publish and manage surplus food listings. |
 | 🔎 Food Discovery | Browse available food and submit donation requests. |
 | 📋 Request Management | Review, approve, reject, cancel, and complete food claims. |
 | 🤝 Community Partners | Partner applications and sponsor directory. |
-| 👤 User Profiles | Manage account information and activity. |
-| 💬 Feedback System | Submit community feedback. |
+| 👤 User Profiles | Account information and activity tracking. |
+| 💬 Feedback System | Collect community feedback. |
 | 🤖 AI Assistant | Gemini-powered Annadan Assistant. |
 | 📍 Location Tools | Leaflet and OpenStreetMap integration with browser location support. |
 
 ## 🧭 How Annadan Works
 
-![Annadan Donation Workflow](docs/assets/donation-workflow.svg)
+<p align="center">
+  <img src="./Annadan-00/docs/assets/donation-workflow.svg" alt="Annadan Food Donation Workflow" width="100%">
+</p>
 
 1. **Donors:** Publish surplus food donations.
 2. **Receivers / NGOs:** Discover available food and submit requests.
 3. **Donors:** Review and manage incoming food requests.
-4. **Volunteers:** Browse listings and support community coordination.
+4. **Volunteers:** Browse food listings and support community coordination.
 
 ## 👥 User Roles
 
@@ -77,15 +97,13 @@ Our mission is to encourage food sharing, reduce food wastage, and make communit
 ## 🛠️ Technology Stack
 
 <p>
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
-
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white">
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white">
 </p>
 
 | Technology | Purpose |
@@ -127,7 +145,7 @@ Our mission is to encourage food sharing, reduce food wastage, and make communit
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-cd YOUR-REPOSITORY
+cd YOUR-REPOSITORY/Annadan-00
 ```
 
 ### 2. Start a Local Server
@@ -148,14 +166,14 @@ The application uses JavaScript ES modules. Use a local HTTP server instead of o
 
 Annadan is deployed using Vercel.
 
-**Deployment URL:** https://annadan-00.vercel.app/
+**Production URL:** https://annadan-00.vercel.app/
 
-Recommended Vercel configuration:
+Recommended Vercel configuration for the current GitHub folder structure:
 
 | Setting | Value |
 |---|---|
 | Framework Preset | Other |
-| Root Directory | `./` |
+| Root Directory | `Annadan-00` |
 | Build Command | Empty |
 | Output Directory | `.` |
 | Install Command | Empty |
@@ -181,7 +199,7 @@ Authentication Callback:
 https://annadan-00.vercel.app/auth-callback.html
 ```
 
-Apply the SQL migrations from:
+Apply SQL migrations from:
 
 ```text
 supabase/migrations/
@@ -213,53 +231,57 @@ Some capabilities are not yet fully implemented as production services:
 - Donation-specific GPS mapping.
 - Independently audited impact reporting.
 
-The location map currently uses browser location, rather than displaying individual donation coordinates.
+The location map currently uses browser location rather than displaying individual donation coordinates.
 
 ## 📁 Project Structure
 
 ```text
-Annadan/
+Repository/
 │
-├── index.html
-├── login.html
-├── register.html
-├── auth-callback.html
-├── create-donation.html
-├── donations.html
-├── requests.html
-├── profile.html
-├── activity.html
-├── community-partners.html
-├── gemini-assistant.html
-├── feedback.html
-├── features.html
-├── impact.html
-├── settings.html
+├── README.md
 │
-├── css/
-│   └── style.css
-│
-├── js/
-│   ├── app-shell.js
-│   ├── auth.js
-│   ├── dashboard.js
-│   ├── supabase-client.js
-│   └── ...
-│
-├── images/
-│   └── annadan-watermark.jpeg
-│
-├── docs/
-│   └── assets/
-│       ├── annadan-community-banner.jpg
-│       └── donation-workflow.svg
-│
-└── supabase/
-    ├── functions/
-    │   └── gemini-assistant/
-    │       └── index.ts
+└── Annadan-00/
     │
-    └── migrations/
+    ├── index.html
+    ├── login.html
+    ├── register.html
+    ├── auth-callback.html
+    ├── create-donation.html
+    ├── donations.html
+    ├── requests.html
+    ├── profile.html
+    ├── activity.html
+    ├── community-partners.html
+    ├── gemini-assistant.html
+    ├── feedback.html
+    ├── features.html
+    ├── impact.html
+    ├── settings.html
+    │
+    ├── css/
+    │   └── style.css
+    │
+    ├── js/
+    │   ├── app-shell.js
+    │   ├── auth.js
+    │   ├── dashboard.js
+    │   ├── supabase-client.js
+    │   └── ...
+    │
+    ├── images/
+    │   └── annadan-watermark.jpeg
+    │
+    ├── docs/
+    │   └── assets/
+    │       ├── annadan-community-banner.jpg
+    │       └── donation-workflow.svg
+    │
+    └── supabase/
+        ├── functions/
+        │   └── gemini-assistant/
+        │       └── index.ts
+        │
+        └── migrations/
 ```
 
 ## 🤝 Contributing
@@ -288,10 +310,12 @@ We believe technology can help communities share resources more effectively.
 
 Annadan aims to connect people, reduce food waste, and encourage a culture of sharing and compassion.
 
-**Share Food. Spread Happiness. Make Every Meal Count.**
+<p align="center">
+  <strong>Annadan — Share Food, Spread Happiness.</strong>
+</p>
 
 <p align="center">
-
-[![Visit Annadan](https://img.shields.io/badge/EXPLORE_ANNADAN-Visit_Live_Website-246b45?style=for-the-badge&logo=vercel&logoColor=white)](https://annadan-00.vercel.app/)
-
+  <a href="https://annadan-00.vercel.app/">
+    <img src="https://img.shields.io/badge/EXPLORE_ANNADAN-Visit_Live_Website-246b45?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Annadan">
+  </a>
 </p>
